@@ -4,10 +4,11 @@
 
 **Zajęcia nr / temat:** Laboratorium 7 — Projekt generacyjny, część 2: budowa i uczenie Char-RNN
 
-**Autor / grupa:** Bartosz Paluda
+**Autor:** Bartosz Paluda
 
 **Data:** 02.12.2026
 
+**Link do Github'a:** https://github.com/bartoszpaluda/Projekt-generacyjny-czesc-2-budowa-i-uczenie-Char-RNN
 ## 1. Cel ćwiczenia
 
 Celem ćwiczenia jest budowa, porównanie architektoniczne oraz trening znakowego modelu języka (Char-RNN) na przygotowanym polskim korpusie z Laboratorium 6. W ramach zadania przeprowadzono pilotaż porównujący komórki GRU i LSTM, wytrenowano wybrany wariant z regularną walidacją, zapisano najlepszy checkpoint (`best`) oraz zweryfikowano jakość modelu na odłożonym zbiorze testowym za pomocą entropii krzyżowej i miary perplexity (PPL).
