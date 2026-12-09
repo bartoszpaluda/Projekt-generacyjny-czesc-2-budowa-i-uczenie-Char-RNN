@@ -4,7 +4,7 @@
 
 **Zajęcia nr / temat:** Laboratorium 7 — Projekt generacyjny, część 2: budowa i uczenie Char-RNN
 
-**Autor / grupa:** Bartek / \[Wpisz numer grupy\]
+**Autor / grupa:** Bartosz Paluda
 
 **Data:** 02.12.2026
 
@@ -45,7 +45,8 @@ Przeprowadzono trening wybranego modelu GRU w budżecie **4500 kroków** (czas c
 
   * Test Perplexity (PPL): **6.57**
 
-*(Wstaw tutaj wygenerowany wykres krzywych uczenia: `lab07_krzywe_uczenia.png`)*
+<img width="889" height="440" alt="image" src="https://github.com/user-attachments/assets/db06db25-d8eb-485a-a196-4c217116d4bb" />
+
 
 ### 3. Sprawdzenie checkpointu w świeżej sesji
 
